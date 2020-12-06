@@ -1,5 +1,6 @@
 **Index:**
-- [Player](#Player)
+- [General](#General)
+- [Hotkey](#Hotkey)
 ***
 ```
 Config-Version: 1
