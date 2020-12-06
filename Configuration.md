@@ -10,7 +10,6 @@ Check-Updates: true
 * **Debugging** - To print the debug messages in console.
 * **Check-Updates** - Check the plugin version and updates when server started.
 ***
-***
 # General
 ```
 General:
