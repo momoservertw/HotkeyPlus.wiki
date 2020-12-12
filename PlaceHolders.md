@@ -38,4 +38,5 @@ Other | Description | Example
 %localtime_time% | To get the local time. | 2020/08/08 12:30:00
 %random_number%NUMBER%| To get a random number.	| 1120
 %random_player% | To get a random online player. | AllBye
+%random_player_except%player1,player2% | To get a random online player except for the players. | AllBye
 ***
